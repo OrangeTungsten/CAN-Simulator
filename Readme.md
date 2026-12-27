@@ -71,6 +71,7 @@ For testing the simulator without physical hardware, it is recommended to use **
 
 com0com creates virtual COM port pairs that allow two applications to communicate as if they were connected through a physical serial cable.
 
+For monitoring and capturing incoming serial messages, **[CoolTerm](https://freeware.the-meiers.org/)** is recommended. The repository includes a configuration file with the suggested CoolTerm settings. However, any other serial terminal application can be used.
 
 ## Developer
 
@@ -81,4 +82,4 @@ Creator of IntelliGauge
 
 ## License
 
-GPL v3
+GNU GENERAL PUBLIC LICENSE
